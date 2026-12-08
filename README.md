@@ -1,6 +1,6 @@
 # canni22.github.io
 
-Portfolio of Canni: graphic, media, web and sound design. Designer and sound specialist at [Code Labor](https://code-labor.com/?utm_source=github&utm_medium=repo&utm_campaign=portfolio).
+Portfolio of Canni: graphic, media, web and sound design. Design engineer at [Code Labor](https://code-labor.com/?utm_source=github&utm_medium=repo&utm_campaign=portfolio).
 
 **Live:** https://canni22.github.io
 
