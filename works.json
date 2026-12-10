@@ -24,12 +24,36 @@
     "alt": "AppXpose cover: headline See what your apps really do next to three phone screens with tracker counts"
   },
   {
+    "file": "works/velum.webp",
+    "title": "VELUM",
+    "category": "App Design",
+    "year": 2026,
+    "description": "Privacy app for iPhone that finds sensitive photos, screenshots and videos and puts them away, entirely on the device. On the App Store.",
+    "alt": "VELUM cover: headline Your library. Your device. Nothing else. next to phone screens of a private photo library"
+  },
+  {
+    "file": "works/car-showrooms.webp",
+    "title": "Car Showrooms",
+    "category": "App Design",
+    "year": 2026,
+    "description": "Showroom images for car dealerships in minutes: cut-out and relighting, licensed per dealership.",
+    "alt": "Car Showrooms cover: headline Every car in the showroom. In minutes. next to phones showing cars in a bright showroom"
+  },
+  {
     "file": "works/geo-tracker-pro.webp",
     "title": "GEO-TRACKER PRO",
     "category": "App Design",
     "year": 2026,
     "description": "Digital time clock with a GPS check: employee app and control center for Windows and macOS in one design. Solo build, in TestFlight. Screens show sample data.",
     "alt": "GEO-TRACKER PRO cover: a phone with a running shift timer next to the control center with a team list and a map"
+  },
+  {
+    "file": "works/lunabia.webp",
+    "title": "Lunabia",
+    "category": "App Design",
+    "year": 2026,
+    "description": "Family app for moments, growth and cycle tracking, offline first. In development.",
+    "alt": "Lunabia cover: the app icon next to phone screens with a day view, a growth chart and a cycle calendar"
   },
   {
     "file": "works/ai-chat-sounds.webp",
@@ -56,11 +80,27 @@
     "alt": "Profile Studio cover: headline Design your profile, publish in one commit, next to the app window"
   },
   {
+    "file": "works/cl-project.webp",
+    "title": "CL Project",
+    "category": "Tools",
+    "year": 2026,
+    "description": "Internal workspace for two at Code Labor: boards, tasks and files, live on the web and on the iPhone.",
+    "alt": "CL Project cover: headline Two people. Two boards. Always in sync. next to task boards on desktop and phone"
+  },
+  {
     "file": "works/code-labor-website.webp",
     "title": "Code Labor website",
     "category": "Web",
     "year": 2026,
     "description": "Design and build of the studio’s bilingual website on Cloudflare Workers.",
     "alt": "Code Labor website: the logo with the line AI solutions, apps and software, next to a services page"
+  },
+  {
+    "file": "works/veto-30.webp",
+    "title": "VETO 30",
+    "category": "AI",
+    "year": 2026,
+    "description": "AI character and music video for an artist persona.",
+    "alt": "VETO 30: an AI-generated artist on a rooftop above Berlin at night"
   }
 ]
