@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "file": "works/aura-echo-of-ourelios.webp",
+    "title": "AURA: Echo of Ourelios",
+    "category": "Game Art",
+    "year": 2026,
+    "description": "Key art for my own 2.5D open-world adventure in Godot 4 for PC and Steam: a gray valley painted back into the colors of a world above the clouds. In development.",
+    "alt": "Aura in a green robe on a cliff above a sea of clouds, a translucent dragon of light behind her"
+  },
+  {
+    "file": "works/lumino-cosmic-pet.webp",
+    "title": "Lumino – Cosmic Pet",
+    "category": "App Design",
+    "year": 2026,
+    "description": "Virtual pet for iOS, built with Mahere: character, interface, the scene drawn in Skia and every sound synthesized in code. On the App Store.",
+    "alt": "Lumino, a glowing cat-like creature of starlight with flowers in its hair, next to the Lumino logo"
+  },
+  {
+    "file": "works/appxpose.webp",
+    "title": "AppXpose",
+    "category": "App Design",
+    "year": 2026,
+    "description": "Privacy app for iPhone and Android that shows the trackers, sensors and data leaks behind your apps. Brand, interface and screens.",
+    "alt": "AppXpose cover: headline See what your apps really do next to three phone screens with tracker counts"
+  },
+  {
+    "file": "works/geo-tracker-pro.webp",
+    "title": "GEO-TRACKER PRO",
+    "category": "App Design",
+    "year": 2026,
+    "description": "Digital time clock with a GPS check: employee app and control center for Windows and macOS in one design. Solo build, in TestFlight. Screens show sample data.",
+    "alt": "GEO-TRACKER PRO cover: a phone with a running shift timer next to the control center with a team list and a map"
+  },
+  {
+    "file": "works/ai-chat-sounds.webp",
+    "title": "AI Chat Sounds",
+    "category": "Sound",
+    "year": 2026,
+    "description": "26 quiet sound cues for AI chat interfaces, synthesized in plain JavaScript and accessible by default. Open source.",
+    "alt": "AI Chat Sounds header with a waveform and the line sound cues for AI chat interfaces"
+  },
+  {
+    "file": "works/calm-agent-sounds.webp",
+    "title": "Calm Agent Sounds",
+    "category": "Sound",
+    "year": 2026,
+    "description": "Two calm notification packs for Claude Code, Codex and other coding agents, mastered to a loudness target per role. Listed in the peon-ping registry.",
+    "alt": "Calm Agent Sounds header: quiet notification sounds for coding agents"
+  },
+  {
+    "file": "works/profile-studio.webp",
+    "title": "Profile Studio",
+    "category": "Tools",
+    "year": 2026,
+    "description": "Windows app that audits, designs and publishes a GitHub profile in one commit, with a growth radar and a reply studio. Screens show a made-up example profile.",
+    "alt": "Profile Studio cover: headline Design your profile, publish in one commit, next to the app window"
+  },
+  {
+    "file": "works/code-labor-website.webp",
+    "title": "Code Labor website",
+    "category": "Web",
+    "year": 2026,
+    "description": "Design and build of the studio’s bilingual website on Cloudflare Workers.",
+    "alt": "Code Labor website: the logo with the line AI solutions, apps and software, next to a services page"
+  }
+]
